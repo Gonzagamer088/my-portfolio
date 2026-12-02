@@ -1,6 +1,6 @@
 var _a, _b;
 const hostInfo = {
-	version: "9ed0cd9",
+	version: "0f7b11f",
 	scopeCanvas: JSON.parse("true"),
 };
 const projectIdRegex = /^\/projects\/(?<prefix>(?:(?:[A-Za-z0-9]+-)*[A-Za-z0-9]+--)?)(?<id>[A-Za-z0-9]{20})(?<accessToken>(?:-[A-Za-z0-9]+)?)/;
